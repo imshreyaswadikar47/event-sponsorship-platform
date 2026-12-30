@@ -17,6 +17,6 @@ A containerized full-stack web application built with **PHP 8.2 (Apache)**, **My
 ## Run Locally
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/event-sponsorship-platform.git](https://github.com/YOUR_USERNAME/event-sponsorship-platform.git)
+   git clone [https://github.com/imshreyaswadikar47/event-sponsorship-platform.git](https://github.com/imshreyaswadikar47/event-sponsorship-platform.git)
    cd event-sponsorship-platform
    
